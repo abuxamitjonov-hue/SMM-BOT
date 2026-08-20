@@ -21,7 +21,7 @@ import requests
 #  SOZLAMALAR — shu qismlarni o'zingizga moslab to'ldiring
 # ============================================================
 
-TOKEN = "SIZNING_BOT_TOKENINGIZ"          # @BotFather dan olingan token
+TOKEN = "8911336928:AAFFox6a8v3qSYVq7RzHU3aJ3F5kT0hpSno"          # @BotFather dan olingan token
 ADMIN_ID = 8920991064                      # Admin Telegram ID
 
 CARD_NUMBER = "9860 0966 0130 8230"
