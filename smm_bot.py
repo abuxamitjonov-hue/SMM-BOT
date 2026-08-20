@@ -30,16 +30,16 @@ CARD_OWNER = "Xamitjonov Abdulxamid"
 SUPPORT_USERNAME = "Xamidov_xalal"         # Qo'llab-quvvatlash uchun admin username
 
 # SMM panel API (Telegram/Instagram/Youtube xizmatlari uchun, standart v2 format)
-SMM_API_URL = "https://6a807d097e3dc.xvest1.ru/api/v2"
-SMM_API_KEY = "354dc719c12ed818775acb885f11a9f8"
+SMM_API_URL = "https://seen1.uz/api/v2"
+SMM_API_KEY = "02742b091d31b00d5d86e12d1d4c5c4b"
 
 # Raqam sotib olish API (SaleSeen SMS API)
-NUMBER_API_URL = "https://saleseen.uz/api/sms"
-NUMBER_API_KEY = "02742b091d31b00d5d86e12d1d4c5c4b"
+NUMBER_API_URL = "https://smmseen.uz/number_api"
+NUMBER_API_KEY = "d90f93868eb68ff5e03bcca5acb3429c"
 NUMBER_SERVER = 1              # Standart server raqami
 NUMBER_MARKUP_PERCENT = 80     # Raqam narxiga qo'shiladigan foyda foizi
 
-SMM_MARKUP_PERCENT = 100       # Telegram/Instagram/Youtube xizmatlari narxiga qo'shiladigan foyda foizi
+SMM_MARKUP_PERCENT = 75       # Telegram/Instagram/Youtube xizmatlari narxiga qo'shiladigan foyda foizi
 
 # Telegram Premium tariflari
 PREMIUM_TARIFFS = {
