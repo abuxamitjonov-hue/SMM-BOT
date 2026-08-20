@@ -341,7 +341,7 @@ def _number_api_call(params: dict):
 
 
 async def number_get_countries():
-    return await asyncio.to_thread(_number_api_call, {"action": "availableCountries"})
+    return await asyncio.to_thread(_number_api_call, {"action": "countries"})
 
 
 async def number_get_price(country: str):
